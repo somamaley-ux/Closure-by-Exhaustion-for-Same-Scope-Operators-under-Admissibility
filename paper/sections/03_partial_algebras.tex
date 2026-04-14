@@ -1,0 +1,111 @@
+\section{Partial algebras, standing envelopes, and graph rigidity}\label{sec:partial-algebras}
+
+We now specialize the standing-relative framework to partial algebras. The carrier \(X\) from \Cref{sec:framework} is interpreted here as the standing-bearing envelope under audit. The point of the section is that a \same{} extension cannot change the primitive operator graph on that carrier without changing the very object whose standing it claims to preserve.
+
+\subsection{Basic definitions}
+
+\begin{definition}[Partial algebra]
+A \emph{partial algebra} is a pair \(\A=(X,\Omega)\) where \(X\) is a carrier set and \(\Omega\) is a family of partial operations
+\[
+\omega:X^{n_\omega}\rightharpoonup X
+\]
+of varying finite arity. An expression built from operators in \(\Omega\) is admissible only where every intermediate evaluation is defined.
+\end{definition}
+
+\begin{definition}[Constraint bundle]
+A subfamily \(\Omega'\subseteq\Omega\) is \emph{jointly admissible} on \(X\) if compositions of operators in \(\Omega'\) are defined exactly where the standing-fixed domain conditions are preserved. Such a jointly admissible family is called a \emph{constraint bundle}.
+\end{definition}
+
+\begin{definition}[Envelope]
+Given a partial algebra \((X,\Omega')\), an \emph{envelope} is a maximal subset \(E\subseteq X\) that is closed under every operator in \(\Omega'\) wherever those operators are defined.
+\end{definition}
+
+\begin{definition}[AMetric boundary]
+The \emph{AMetric boundary} is the obstruction to adjoining evaluative operators---for example metric, measure,\
+limit, probability, or analogous global evaluators---to a pre-admissible partial algebra in order to decide cases that are undefined on the standing-bearing carrier.
+\end{definition}
+
+\begin{definition}[Admissible extension]
+Let \(\A=(X,\Omega)\). An extension \(\A^\ast=(X^\ast,\Omega^\ast)\) is \emph{admissible} when the following hold:
+\begin{enumerate}[label=(\roman*)]
+    \item \(X\subseteq X^\ast\);
+    \item each \(\omega\in\Omega\) is the restriction of some \(\omega^\ast\in\Omega^\ast\);
+    \item composition in \(\Omega^\ast\) restricts to composition in \(\Omega\);
+    \item every standing-bearing envelope for a constraint bundle of \(\A\) embeds into an envelope for the corresponding bundle of \(\A^\ast\).
+\end{enumerate}
+\end{definition}
+
+\begin{definition}[\same{} admissible extension]
+An admissible extension is \emph{\same{}} when it is presented as preserving \(X\) as the standing-bearing carrier under discussion rather than openly replacing \(X\) by a new carrier, quotient, completion, or ambient regime.
+\end{definition}
+
+\begin{definition}[Nondegeneracy]
+A partial algebra is \emph{nondegenerate} if it has a standing-bearing envelope and at least one operator with proper, non-total domain on that envelope.
+\end{definition}
+
+\subsection{Graph rigidity on the standing-bearing carrier}
+
+\begin{lemma}[Old-graph change is non-conservative]\label{lem:old-graph-change}
+Let \(\A=(X,\Omega)\) and let \(\A^\ast=(X^\ast,\Omega^\ast)\) be an admissible extension. Suppose there exist \(\omega\in\Omega\) of arity \(n\) and \(a\in X^n\) such that
+\[
+a\notin\dom(\omega)\qquad\text{but}\qquad a\in\dom(\omega^\ast).
+\]
+Then the induced partial-algebra structure on the old carrier \(X\) has changed. In particular, the maneuver is not conservative on the standing-bearing carrier.
+\end{lemma}
+
+\begin{proof}
+The graph of a primitive operator on \(X\) is part of the partial-algebra structure carried by \(X\). If \(a\) was previously outside \(\dom(\omega)\) but becomes defined under \(\omega^\ast\), then the graph of the old primitive has been enlarged on old data. That is a change in the induced partial-algebra structure on \(X\), not a mere notational enrichment.
+\end{proof}
+
+\begin{lemma}[Domain fixity on the standing-bearing carrier]\label{lem:domain-fixity}
+Let \(\A=(X,\Omega)\) be a nondegenerate partial algebra, and let \(\A^\ast=(X^\ast,\Omega^\ast)\) be a \same{} admissible extension. Then for every \(\omega\in\Omega\) of arity \(n\),
+\[
+\dom(\omega^\ast)\cap X^n = \dom(\omega).
+\]
+\end{lemma}
+
+\begin{proof}
+Because \(\omega\) is the restriction of \(\omega^\ast\), every old defined tuple remains defined, so
+\[
+\dom(\omega)\subseteq \dom(\omega^\ast)\cap X^n.
+\]
+Assume the inclusion is strict. Then some tuple \(a\in X^n\) is newly defined in the extension. By \Cref{lem:old-graph-change}, the induced partial-algebra structure on the old carrier \(X\) has changed. But a \same{} admissible extension is precisely an extension presented as preserving \(X\) as the same standing-bearing carrier. Changing the primitive graph on \(X\) is not lawful redescription and therefore contradicts \Cref{prop:framework-firewall}. Hence strict enlargement is impossible, and equality follows.
+\end{proof}
+
+\begin{theorem}[No \same{} totalization on the standing-bearing carrier]\label{thm:no-totalization}
+Let \(\A=(X,\Omega)\) be a nondegenerate partial algebra. There is no \same{} admissible extension \(\A^\ast=(X^\ast,\Omega^\ast)\) in which an operator that is partial on \(X\) becomes total on \(X\).
+\end{theorem}
+
+\begin{proof}
+Suppose some \(\omega\in\Omega\) is partial on \(X\) but \(\omega^\ast\) is total on \(X\). Then \(\dom(\omega^\ast)\cap X^n=X^n\), whereas \(\dom(\omega)\subsetneq X^n\). This contradicts \Cref{lem:domain-fixity}.
+\end{proof}
+
+\subsection{Immediate consequences}
+
+\begin{corollary}[No post hoc repair]\label{cor:no-posthoc}
+An undefined operator application on the standing-bearing carrier cannot be made admissible by extending the system after the fact.
+\end{corollary}
+
+\begin{proof}
+Any such repair would have to turn a previously undefined old tuple into a defined one. That is exactly the graph change forbidden by \Cref{lem:domain-fixity,thm:no-totalization}.
+\end{proof}
+
+\begin{corollary}[No deferred admissibility]\label{cor:no-deferred}
+If an operator application is undefined at the stage of formation, no later \same{} admissible extension makes it defined on the same old data.
+\end{corollary}
+
+\begin{proof}
+Deferral changes only the timing of the same forbidden maneuver. The old tuple would still have to become newly defined on the standing-bearing carrier.
+\end{proof}
+
+\begin{corollary}[Envelope invariance on the old carrier]
+Under a \same{} admissible extension, the standing-bearing envelope on the old carrier retains the same primitive graph and therefore the same admissibility profile.
+\end{corollary}
+
+\begin{proof}
+By \Cref{lem:domain-fixity}, every old primitive operator has the same domain on \(X\) before and after extension. By the definition of admissible extension, compositions also restrict correctly. So the induced admissibility profile on the old carrier is unchanged.
+\end{proof}
+
+\begin{remark}
+Later families will repeatedly fail because they demand some disguised form of graph change or global evaluability on \(X\): a completion domain, a comparison totality, a certifying witness space, a weighting class, or an infinitary surrogate. The present section isolates the carrier-level obstruction that those later arguments reuse.
+\end{remark}

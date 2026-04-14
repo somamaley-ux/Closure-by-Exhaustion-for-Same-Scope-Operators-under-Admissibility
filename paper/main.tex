@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{aliascnt}
+\usepackage{enumitem}
+\usepackage{booktabs,longtable,array}
+\usepackage[colorlinks=false,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+\hypersetup{pdfborder={0 0 0}}
+\input{macros}
+
+\hypersetup{
+  pdftitle={Closure by Exhaustion for Same-Scope Operators under Admissibility},
+  pdfauthor={Amos Jay Maley},
+  pdfsubject={Self-contained manuscript on closure by exhaustion under admissibility},
+  pdfkeywords={admissibility, operator closure, partial algebras, totalization, interaction closure}
+}
+
+\title{\textbf{Closure by Exhaustion for Same-Scope Operators under Admissibility}\\
+\large A self-contained derivation from graph rigidity, family classification, and interaction closure}
+\author{Amos Jay Maley}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove a closure theorem for same-scope operators in a standing-relative admissibility regime. The manuscript is self-contained and the derivation is organized so that no load-bearing conclusion is built into a definition. The standing-bearing carrier is modeled by a partial algebra whose primitive domains encode admissibility. We first prove graph rigidity on the standing-bearing carrier and deduce that no same-scope admissible extension can totalize a partial operator there. We then prove that every totalization attempt falls under a finite non-disjoint list: domain enlargement, carrier collapse, evaluative completion, conservative definitional extension, or non-conservative family change. Next we isolate a general auxiliary-datum dichotomy: if a family-specific datum is standing-fixed, the corresponding operator is bookkeeping-equivalent; if not, it is imported and inadmissible. This yields in-paper closure results for selection, forcing, completion, compactness and saturation, universal-property existence, model-theoretic existence, infinity, typicality, canonical representatives, repair, and meta-foundational re-anchoring. We then prove that composition, iteration, diagonalization, fixed-point detours, representation change, foundation swap, absoluteness, and transfer do not create a new admissible family. Therefore every same-scope operator is bookkeeping-equivalent or inadmissible, so mathematics is closed by exhaustion under admissibility. Final chapters record downstream normal forms, scope boundaries, sharpness, and referee-facing dependency structure.
+\end{abstract}
+
+\tableofcontents
+
+\input{sections/01_introduction}
+\input{sections/02_framework}
+\input{sections/03_partial_algebras}
+\input{sections/04_totalization_exhaustion}
+\input{sections/05_family_registry}
+\input{sections/06_interaction_closure}
+\input{sections/07_main_closure}
+\input{sections/08_downstream_collapse}
+\input{sections/09_boundary_sharpness}
+
+\appendix
+\input{appendix/family_exhaustions}
+\input{appendix/attack_ledger}
+\input{appendix/dependency_appendix}
+
+\end{document}

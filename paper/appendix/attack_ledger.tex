@@ -1,0 +1,24 @@
+\section{Interaction attack ledger}
+
+This appendix records the reduction from post-registry attack families to already audited kernels.
+
+{\small
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.21\textwidth} >{\raggedright\arraybackslash}p{0.28\textwidth} >{\raggedright\arraybackslash}p{0.20\textwidth} >{\raggedright\arraybackslash}p{0.17\textwidth}}
+\toprule
+Attack class & First non-bookkeeping dependency & Disposition & Main theorem in this paper \\
+\midrule
+\endfirsthead
+\toprule
+Attack class & First non-bookkeeping dependency & Disposition & Main theorem in this paper \\
+\midrule
+\endhead
+Hidden kernel or semantic disguise & Audited kernel becomes visible under provenance analysis & Rebranded registry family or inadmissible & \Cref{lem:kernel-provenance,thm:no-emergence} \\
+Finite composition or alternation & First non-bookkeeping stage in the pipeline & Bookkeeping or already closed family & \Cref{thm:composition-closure} \\
+Iteration, staging, or deferred limit output & Finite-stage kernel or else completion, infinity, forcing, typicality, or repair device & Bookkeeping or inadmissible & \Cref{thm:iteration-closure} \\
+Diagonalization or self-reference & Selector, total evaluator, semantic certifier, completion, or standing trap & Bookkeeping or inadmissible & \Cref{thm:diagonal-closure} \\
+Foundation swap, interpretation, absoluteness, or transfer & Privileged translation, arbitration rule, external witness, selector, or meta-authority; otherwise only forced coincidence & Bookkeeping or inadmissible & \Cref{thm:foundation-closure} \\
+Complexity promotion or practice-based leakage & Complexity-based selector, evaluative metric, or external authority & Bookkeeping or inadmissible & \Cref{thm:no-emergence} \\
+\bottomrule
+\end{longtable}
+}

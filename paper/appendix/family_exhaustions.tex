@@ -1,0 +1,106 @@
+\section{Detailed family exhaustions used in the proof spine}
+\label{sec:family-exhaustions}
+
+This appendix contains the long case analyses invoked in \Cref{sec:family-registry}. The proofs here are part of the paper's internal derivation. They are placed in an appendix only to keep the main narrative readable.
+
+\subsection{Choice and selection}
+
+\begin{definition}[Witness-preserving redescription]
+Let \(D\) be an admissible domain. A \emph{witness-preserving redescription} of \(D\) is a lawful redescription of the candidate space that fixes every standing-bearing witness already determined by the admissible structure of \(D\).
+\end{definition}
+
+\begin{lemma}[Choice trichotomy]\label{lem:choice-trichotomy}
+Let \(S\) be a purported selector on an admissible domain \(D\). Then at least one of the following occurs:
+\begin{enumerate}[label=(\arabic*)]
+    \item the output of \(S\) is already standing-fixed by admissible invariants of \(D\);
+    \item the action of \(S\) depends on an auxiliary parameter, order, oracle, complexity score, or index not fixed by standing;
+    \item \(S\) distinguishes among candidates that remain admissibly indistinguishable under witness-preserving redescription.
+\end{enumerate}
+These cases cover the selector space, but they need not be mutually exclusive.
+\end{lemma}
+
+\begin{proof}
+If the output is fixed under all witness-preserving redescriptions, we are in case (1). Otherwise the selector varies under some such redescription. If that variation is explained by an auxiliary parameter or ranking rule, then case (2) holds. If not, then the selector is distinguishing among candidates that standing itself has not distinguished, which is case (3). Therefore the three cases cover all selector behavior.
+\end{proof}
+
+\begin{lemma}[Transform-then-select reduction]\label{lem:transform-then-select}
+Let \(T\) be a transformation on admissible data and let \(\mathrm{Sel}_T\) be a purported canonical selector on \(T(D)\). Then either:
+\begin{enumerate}[label=(\alph*)]
+    \item \(T\) is not admissible-invariant, hence the whole construction is inadmissible; or
+    \item the canonicity of \(\mathrm{Sel}_T\) is induced solely by witnesses already fixed in \(D\), hence the overall strategy is bookkeeping.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+If \(T\) fails admissible invariance, then the transform step already changes standing illicitly and the overall strategy is inadmissible. Assume instead that \(T\) is admissible-invariant. Then any canonicity visible after transformation must either come from standing already fixed before the transformation or from a new selector introduced after transformation. In the first case the transform-then-select program merely reveals data already present and is bookkeeping. In the second case the selection problem has only been relocated, not solved, and the overall strategy is inadmissible.
+\end{proof}
+
+\begin{lemma}[Multivalued refinement reduction]\label{lem:multivalued-refine}
+If a multivalued output admits more than one admissible refinement, the refinement step is itself a selection operator and therefore falls under \Cref{lem:choice-trichotomy}.
+\end{lemma}
+
+\begin{proof}
+A multivalued output does not yet deliver a distinguished witness. Any further step choosing one refinement from many is exactly a selection step. Hence the refinement inherits the same admissibility burden as the original choice problem.
+\end{proof}
+
+\begin{lemma}[Complexity non-canonicity]\label{lem:complexity-noncanonicity}
+Let \(D\) be an admissible domain with a nontrivial orbit of admissibly indistinguishable candidates. Any complexity measure capable of distinguishing members of that orbit is not standing-fixed. Conversely, if the complexity measure is standing-fixed, any minimizer it induces is already standing-fixed or else falls back to a refinement problem.
+\end{lemma}
+
+\begin{proof}
+If the measure distinguishes members of a nontrivial orbit, then some witness-preserving redescription changes the measured values. The measure is therefore not standing-fixed. Conversely, if the measure is standing-fixed, then every witness-preserving redescription preserves the minimizer set. A unique minimizer is already standing-fixed, and multiple minimizers return the problem to \Cref{lem:multivalued-refine}.
+\end{proof}
+
+\begin{theorem}[Exhaustive closure of choice and selection]\label{thm:choice-appendix}
+Every conceivable \same{} choice or selection strategy is either inadmissible or bookkeeping-equivalent.
+\end{theorem}
+
+\begin{proof}
+By \Cref{lem:choice-trichotomy}, bare selection already falls under the three fundamental cases. Case (1) is bookkeeping. Cases (2) and (3) are inadmissible.
+
+It remains to check common detours. Restricted selection, representative-picking, and canonical-form selection are specializations of the trichotomy. Multivalued-then-refine strategies reduce to \Cref{lem:multivalued-refine}. Oracle, global-order, and auxiliary-parameter strategies are case (2). Min-complexity and rank-minimization strategies reduce to \Cref{lem:complexity-noncanonicity}. Compactness, completion, Skolemization, forcing, absoluteness, and other transform-then-select programs reduce to \Cref{lem:transform-then-select}. Meta-foundational attempts to add a primitive selector are inadmissible by \Cref{prop:meta-reanchoring}. No \same{} choice strategy escapes these reductions.
+\end{proof}
+
+\subsection{Genericity and forcing}
+
+\begin{theorem}[Exhaustive closure of genericity and forcing]\label{thm:forcing-appendix}
+Every \same{} genericity or forcing maneuver falls under at least one of the following classes, and every covered class is bookkeeping or inadmissible:
+\begin{enumerate}[label=\textup{Class \Roman*:}, leftmargin=3.5em]
+    \item direct generic output;
+    \item existence-only forcing;
+    \item canonical or invariant genericity;
+    \item Boolean-valued or algebraic surrogate output;
+    \item absoluteness or invariance transfer;
+    \item iterated or staged forcing;
+    \item forcing-as-completion;
+    \item meta-foundational re-anchoring.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Any forcing maneuver must either output a generic witness, assert one without outputting it, replace it by a surrogate, transport it across a representation boundary, produce it by staging, interpret it as completion, or certify it by appeal to higher authority. Those mechanisms cover the forcing landscape listed above.
+
+Class I is inadmissible unless the alleged generic witness is already standing-fixed, in which case the output is bookkeeping rather than genuinely generic. Class II asserts existence by appeal to a certifying witness and is therefore blocked by \Cref{prop:model-existence}. Class III asks for a canonical generic and so reduces to choice and selection by \Cref{thm:choice-appendix}. Class IV is either a bookkeeping redescription of previously fixed data or a disguised evaluative completion, hence falls under \Cref{prop:completion-family}. Class V is either bookkeeping transfer of already fixed information or else depends on a privileged transfer criterion not fixed by standing, which is inadmissible. Class VI either exhibits novelty at a finite stage, reducing to the previous classes, or else postpones novelty to a limit stage and falls under \Cref{prop:completion-family,prop:infinity}. Class VII is direct completion and is blocked by \Cref{prop:completion-family}. Class VIII is blocked by \Cref{prop:meta-reanchoring}. Therefore every genericity or forcing maneuver is bookkeeping or inadmissible.
+\end{proof}
+
+\subsection{Standing repair}
+
+\begin{theorem}[Exhaustive closure of standing repair]\label{thm:repair-exhaustion}
+Any attempt to repair admissibility or standing falls under at least one of the following seven classes, and every covered class is blocked:
+\begin{enumerate}[label=\textup{Class \Roman*:}, leftmargin=3.5em]
+    \item post hoc correction;
+    \item temporal deferral;
+    \item local isolation;
+    \item probabilistic or typicality-based recovery;
+    \item ensemble or averaging recovery;
+    \item semantic or formal redescription;
+    \item authoritative override.
+\end{enumerate}
+Consequently no admissible standing repair exists.
+\end{theorem}
+
+\begin{proof}
+A repair strategy must act either after the fact, at a later time, on a purportedly isolated subsystem, by weighting or averaging, by reinterpretation, or by authority. Those mechanisms cover the repair landscape listed above.
+
+Class I is ruled out by \Cref{cor:no-posthoc}. Class II is ruled out by \Cref{cor:no-deferred}. Class III fails because \same{} standing is attached to the original object, not merely to a detachable subsystem; isolating the failure therefore changes the object under discussion rather than repairing it. Class IV is ruled out by \Cref{prop:typicality}. Class V reduces to Class IV because averaging and ensemble rescue still require a weighting or prevalence rule not fixed by standing. Class VI is blocked by \Cref{prop:framework-firewall}: redescription cannot launder a failure of standing into success. Class VII is blocked by \Cref{prop:meta-reanchoring}. Hence no repair class survives.
+\end{proof}

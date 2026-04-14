@@ -1,0 +1,19 @@
+Closure by Exhaustion for Same-Scope Operators under Admissibility
+Standalone axiom audit note
+
+- package build target: `lake build`
+- dedicated audit target:
+  `lake env lean Checks\\Axiom\\SameScopeClosureExhaustionAxiomCheck.lean`
+
+Audit summary:
+
+- the paper-facing theorem surface builds successfully
+- the deeper audited backend builds successfully
+- the strongest constructive closure routes in the package are intended to be
+  the referee-facing axiom-free paths
+
+Important note:
+
+- some convenience theorems in the package still use classical reasoning
+- the constructive variants are the stronger audit targets when an axiom-free
+  statement is desired

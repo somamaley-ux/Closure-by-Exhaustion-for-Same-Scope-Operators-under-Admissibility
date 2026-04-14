@@ -1,0 +1,104 @@
+\section{Boundary and sharpness}
+\label{sec:boundary-sharpness}
+
+A theorem this strong invites three immediate referee questions. First, exactly what does it claim and what does it leave outside its scope? Second, are the framework clauses really necessary, or are some ornamental? Third, is any major conclusion hidden in a definition rather than derived? This section answers all three questions. It adds no new load-bearing obstruction. Its purpose is to make scope, sharpness, and non-circularity explicit.
+
+\subsection{Boundary of theorem-scope}
+
+\begin{proposition}[Boundary of theorem-scope]\label{prop:scope-boundary}
+\Cref{thm:main-closure} governs only \same{} operators acting on standing-fixed carriers under the framework of \Cref{sec:framework}. It does not forbid:
+\begin{enumerate}[label=(\roman*)]
+    \item conservative definitional extension, ordinary theorem proving, or lawful redescription;
+    \item explicit scope change, carrier enlargement, quotient replacement, or foundation replacement declared openly as a new regime rather than as preservation of the old one;
+    \item metamathematical use of forcing, compactness, model theory, universality, or fixed-point theorems as external techniques not re-imported as new \same{} operators.
+\end{enumerate}
+What it forbids is only the re-entry claim that any of (i)--(iii) yields additional \same{} admissible operator power on the original carrier.
+\end{proposition}
+
+\begin{proof}
+Item (i) is built into bookkeeping equivalence and reiterated in \Cref{prop:framework-firewall,lem:bookkeeping-composition,cor:residual-practice}. Item (ii) is exactly the distinction drawn in \Cref{prop:five-class-disposition}: domain enlargement, carrier collapse, and non-conservative family change do not count as \same{} extension of the original object. Item (iii) is the standing distinction emphasized by \Cref{thm:downstream-normal-form}: the paper does not deny the surrounding theorem language or method, only its use as a \same{} standing-generative operator. Thus the theorem is boundary-specific rather than globally eliminative.
+\end{proof}
+
+\begin{corollary}[Explicit scope change is the only non-bookkeeping exit]\label{cor:scope-change-only-exit}
+Let \(F\) be a mathematically nontrivial extension procedure. If \(F\) is neither bookkeeping-equivalent nor inadmissible under the standing-fixed regime, then its only remaining interpretation is as an explicit scope change rather than a \same{} extension.
+\end{corollary}
+
+\begin{proof}
+Apply \Cref{thm:main-closure} and \Cref{prop:scope-boundary}. A non-bookkeeping procedure cannot remain inside theorem-scope unless it is inadmissible. If it is still treated as mathematically meaningful, it must therefore be acknowledged as a change of regime.
+\end{proof}
+
+\subsection{Non-circularity of the foundational setup}
+
+\begin{proposition}[No definitional totalization loophole]\label{prop:no-definitional-loophole}
+The no-totalization theorem is not built into the definition of admissible extension. In \Cref{sec:partial-algebras}, admissible extension requires extension, restriction of old operators, compatibility of compositions, and envelope embedding; it does not assume equality of old operator domains on the standing-bearing carrier. Domain fixity is derived later in \Cref{lem:domain-fixity}.
+\end{proposition}
+
+\begin{proof}
+Inspect the definition of admissible extension in \Cref{sec:partial-algebras}. It contains no clause asserting \(\dom(\omega^\ast)\cap X^n=\dom(\omega)\). That equality appears only as the conclusion of \Cref{lem:domain-fixity}, which is proved using \Cref{lem:old-graph-change,prop:framework-firewall}. The no-totalization theorem \Cref{thm:no-totalization} is then deduced from domain fixity. Hence the key impossibility result is derived rather than stipulated.
+\end{proof}
+
+\subsection{Hypothesis-sharpness in the audit sense}
+
+\begin{definition}[Audit-sharpness]
+A framework clause is \emph{audit-sharp} when dropping it reopens at least one previously discharged counterexample class, even if the reopened move is mathematically meaningful only outside the original regime.
+\end{definition}
+
+\begin{theorem}[Audit-sharpness of the closure hypotheses]\label{thm:sharpness}
+The major hypotheses of the integrated proof are audit-sharp.
+\begin{enumerate}[label=(\alph*)]
+    \item If standing need not be generation-bound, then post hoc repair and deferred admissibility are no longer blocked.
+    \item If graph fixity on the standing-bearing carrier is abandoned, direct totalization on the old carrier is no longer excluded by the proof.
+    \item If \same{} is abandoned, domain enlargement, carrier collapse, completion, infinity, and foundation-swap maneuvers reappear as open regime changes.
+    \item If lawful redescription need not preserve normalization and overlap identity, canonical representatives and representational divergence are no longer forced to collapse to bookkeeping or inadmissibility.
+    \item If external witnesses, comparison totalities, weighting rules, or meta-criteria are allowed, then universality, model-theoretic existence, compactness and saturation, typicality, and meta-foundational re-anchoring are no longer blocked by the integrated proof.
+\end{enumerate}
+Accordingly no major framework clause in the paper is ornamental.
+\end{theorem}
+
+\begin{proof}
+Part (a) is exactly the negation of \Cref{cor:no-posthoc,cor:no-deferred,prop:repair}; the repair families are discharged only because standing must be present at the point of action. Part (b) is the direct negation of the graph-fixity mechanism in \Cref{lem:old-graph-change,lem:domain-fixity,thm:no-totalization}. Part (c) is the status assigned to Classes II and V in \Cref{prop:five-class-disposition}, and it is the reason completion, infinity, and foundation swap are blocked only as \emph{\same{}} operators rather than as formal techniques by \Cref{prop:completion-family,prop:infinity,thm:foundation-closure}. Part (d) removes the bookkeeping collapse of lawful redescription and with it the forced-coincidence constraints recorded in \Cref{prop:canonical,lem:translation-uniqueness,thm:closure-certificates}. Part (e) removes exactly the imported-data obstructions used in \Cref{lem:auxiliary-datum,prop:compactness-family,prop:universality,prop:model-existence,prop:typicality,prop:meta-reanchoring}. In each case the dropped clause corresponds to a definite attack family already catalogued in the proof. That is the sense in which the hypotheses are sharp.
+\end{proof}
+
+\subsection{Reviewer quick-reference matrix}
+
+{\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.22\textwidth} >{\raggedright\arraybackslash}p{0.21\textwidth} >{\raggedright\arraybackslash}p{0.26\textwidth} >{\raggedright\arraybackslash}p{0.17\textwidth}}
+\toprule
+Framework clause retained & If dropped & Reopened attack class & Main discharge in the paper \\
+\midrule
+\endfirsthead
+\toprule
+Framework clause retained & If dropped & Reopened attack class & Main discharge in the paper \\
+\midrule
+\endhead
+Generation-bound standing & standing may be supplied later & post hoc repair; deferred admissibility; authority-based rescue & \Cref{cor:no-posthoc,cor:no-deferred,prop:repair} \\
+Graph fixity on the old carrier & the old primitive graph may be widened & direct totalization on the standing-bearing carrier & \Cref{lem:old-graph-change,lem:domain-fixity,thm:no-totalization} \\
+\same{} restriction & regime change is allowed while being described as preservation & domain enlargement; carrier collapse; non-conservative extension; completion or infinity by open scope shift & \Cref{prop:five-class-disposition,thm:closure-totalization,prop:completion-family,prop:infinity} \\
+Normalization-preserving lawful redescription & overlap identity need not be respected & canonicalization; representational divergence; foundation-swap return ambiguity & \Cref{prop:canonical,lem:translation-uniqueness,thm:closure-certificates} \\
+Ban on imported witnesses or criteria & certifiers and witnesses may be imported & model-theoretic existence; meta-foundational re-anchoring; semantic certification & \Cref{lem:auxiliary-datum,prop:model-existence,prop:meta-reanchoring} \\
+Ban on imported global comparison or weighting data & comparison and weighting data may be supplied from outside standing & universality; compactness and saturation; typicality and weighting schemes & \Cref{lem:auxiliary-datum,prop:compactness-family,prop:universality,prop:typicality} \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection{What remains after closure}
+
+\begin{proposition}[Closure is not triviality]\label{prop:not-triviality}
+\Cref{thm:main-closure} does not trivialize internal mathematics. What remains after closure includes proofs, equivalence theorems, invariant extraction, normalization, overlap certification, and engineering inside fixed standing envelopes.
+\end{proposition}
+
+\begin{proof}
+By \Cref{cor:residual-practice}, admissible practice survives as internal transformation, lawful redescription, and bookkeeping within fixed standing envelopes. By \Cref{thm:closure-certificates,thm:fixedpoint-collapse,thm:model-collapse,thm:universality-collapse,thm:downstream-normal-form}, substantial classical theorem families remain visible as interface certificates, closure-saturation laws, standing traps, and extension-invariance results. Closure therefore removes only \same{} standing-generation, not internal mathematical structure.
+\end{proof}
+
+\begin{proposition}[No downstream circularity]\label{prop:no-circularity}
+No result in \Cref{sec:downstream,sec:boundary-sharpness} is used in the proof of \Cref{thm:main-closure}. The main closure theorem depends only on the framework, graph rigidity, finite exhaustion, the family-wise derivation layer, the detailed appendical exhaustions used there, and the interaction chapter.
+\end{proposition}
+
+\begin{proof}
+Inspect the proof of \Cref{thm:main-closure}. It cites only \Cref{lem:kernel-provenance,thm:registry,thm:no-emergence,thm:no-totalization,thm:closure-totalization,prop:repair}. The detailed family exhaustions live in Appendix \Cref{sec:family-exhaustions} but are part of the proof spine because \Cref{sec:family-registry} explicitly calls them. By contrast, \Cref{sec:downstream,sec:boundary-sharpness} enter only after the main theorem is complete. Appendix \Cref{sec:dependency-appendix} records the dependency ledger explicitly.
+\end{proof}
+
+\begin{remark}[Final reviewer-facing reading rule]
+The manuscript should be read in two layers. Sections \Cref{sec:framework,sec:partial-algebras,sec:totalization-exhaustion,sec:family-registry,sec:interaction,sec:main-closure} together with Appendix \Cref{sec:family-exhaustions} are load-bearing. Sections \Cref{sec:downstream,sec:boundary-sharpness} are downstream: they classify consequences, delimit scope, and show that the theorem is audit-sharp and non-circular.
+\end{remark}

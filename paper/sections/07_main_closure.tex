@@ -1,0 +1,58 @@
+\section{Main closure theorem and immediate corollaries}
+\label{sec:main-closure}
+
+At this point the burden of proof has been discharged in the only places where a \same{} counterexample could hide. \Cref{sec:partial-algebras,sec:totalization-exhaustion} rule out direct totalization and its five side routes. \Cref{sec:family-registry} closes every named operator family by reducing family-specific data to the standing-fixed versus imported dichotomy. \Cref{sec:interaction} closes the remaining loophole by proving that interaction among closed families does not generate a new one.
+
+\begin{theorem}[Closure by exhaustion]\label{thm:main-closure}
+Let \(\Reg=(X,\Omega,\approx)\) be a nondegenerate standing-relative regime satisfying the framework fixed in \Cref{sec:framework,sec:partial-algebras,sec:totalization-exhaustion,sec:family-registry,sec:interaction}. Then every \same{} operator on \(X\) is either bookkeeping-equivalent or inadmissible. Equivalently, mathematics is closed by exhaustion under admissibility on the standing-bearing carrier.
+\end{theorem}
+
+\begin{proof}
+Let \(F\) be a purported \same{} operator on admissible input from \(X\). If \(F\) is bookkeeping-equivalent, there is nothing to prove. Assume instead that \(F\) is not bookkeeping-equivalent.
+
+By \Cref{lem:kernel-provenance}, the action of \(F\) exhibits an audited kernel. There are then three possibilities.
+
+\emph{Direct totalization or repair.} If the kernel attempts to make an old undefined case defined, or to repair standing failure after the fact, then \Cref{thm:no-totalization,thm:closure-totalization,prop:repair} dispose of it.
+
+\emph{Direct-family case.} If the kernel is directly an instance of one of the operator families treated in \Cref{sec:family-registry}, then \Cref{thm:registry} disposes of it: \(F\) is bookkeeping-equivalent or inadmissible.
+
+\emph{Disguised or interaction-generated case.} If the alleged novelty is claimed to arise only through composition, staging, diagonalization, foundation swap, transfer, or semantic disguise among registered families, then \Cref{thm:no-emergence} disposes of it: the novelty is bookkeeping or inadmissible.
+
+These three cases cover every non-bookkeeping \same{} operator. Hence no \same{} admissible operator remains except bookkeeping-equivalent ones. That is exactly the claim.
+\end{proof}
+
+\begin{corollary}[No hidden admissible kernel]\label{cor:no-hidden-kernel}
+There is no admissible mathematical operator kernel outside the audited registry.
+\end{corollary}
+
+\begin{proof}
+Any such kernel would either be directly non-bookkeeping, contradicting \Cref{lem:kernel-provenance,thm:registry}, or else emergent by interaction, contradicting \Cref{thm:no-emergence}.
+\end{proof}
+
+\begin{corollary}[No admissible total evaluator]\label{cor:no-total-evaluator}
+There is no \same{} admissible operator that totalizes evaluation over the standing-bearing mathematical operators of the regime.
+\end{corollary}
+
+\begin{proof}
+Any such evaluator would either totalize a partial operator regime directly, invoke a global comparison totality, or certify totality by external authority. Those possibilities are ruled out respectively by \Cref{thm:closure-totalization,prop:universality,prop:meta-reanchoring}.
+\end{proof}
+
+\begin{corollary}[No rescue by representation or foundation change]\label{cor:no-foundation-rescue}
+Changing presentation, representational regime, or foundation cannot convert a closed or inadmissible \same{} operator into an admissible new family.
+\end{corollary}
+
+\begin{proof}
+This is the global restatement of \Cref{thm:foundation-closure}. An admissible round trip is bookkeeping by \Cref{lem:translation-uniqueness}, while a non-bookkeeping round trip requires privileged interpretation, witness import, or authority and is inadmissible.
+\end{proof}
+
+\begin{corollary}[Residual practice after closure]\label{cor:residual-practice}
+What remains admissible after closure is internal transformation, lawful redescription, and bookkeeping within already fixed standing envelopes.
+\end{corollary}
+
+\begin{proof}
+By \Cref{thm:main-closure}, every admissible \same{} operator is bookkeeping-equivalent. By \Cref{cor:no-posthoc,cor:no-deferred,prop:repair}, neither post hoc repair nor deferred standing adds a new admissible layer. So admissible practice is internal rather than standing-generative.
+\end{proof}
+
+\begin{remark}[Transition to downstream consequences]
+The proof spine ends here. The next section adds no new premise. It reclassifies several familiar theorem clusters as consequences of the theorem already proved.
+\end{remark}

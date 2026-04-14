@@ -1,0 +1,135 @@
+\section{Interaction closure: no emergence by composition, iteration, diagonalization, or foundation swap}
+\label{sec:interaction}
+
+\Cref{thm:registry} closes every named operator family. One apparent loophole remains: perhaps no individual family survives, yet some new admissible family emerges only by interaction among them. This section closes that loophole inside the paper itself.
+
+\subsection{Audited kernels and the provenance of non-bookkeeping moves}
+
+\begin{definition}[Audited kernel]
+An \emph{audited kernel} is one of the imported datum types already represented in \Cref{sec:family-registry}: a selector or representative rule, a generic or forcing witness, a completion or total evaluator, a global family of constraints, a global comparison totality, a certifying witness, an infinitary completion surrogate, a weighting class, a privileged identification rule, a repair rule, or a meta-foundational authority.
+\end{definition}
+
+\begin{lemma}[Kernel provenance]\label{lem:kernel-provenance}
+Let \(F\) be a \same{} operator on admissible input \(x\in X\). If \(F\) is not bookkeeping-equivalent on \(x\), then the action of \(F\) depends on at least one audited kernel.
+\end{lemma}
+
+\begin{proof}
+If \(F\) is not bookkeeping-equivalent, then by contraposition of \Cref{lem:auxiliary-datum} some datum needed by \(F\) cannot be standing-fixed by \(x\). Such a non-standing-fixed datum is imported. The family audit of \Cref{sec:family-registry} records the possible imported datum types that can do standing-bearing work on the carrier. Those are exactly the audited kernels listed above. Hence every non-bookkeeping operator exhibits at least one audited kernel.
+\end{proof}
+
+\begin{lemma}[Bookkeeping is stable under finite composition]\label{lem:bookkeeping-composition}
+A finite composite of bookkeeping-equivalent \same{} stages is bookkeeping-equivalent.
+\end{lemma}
+
+\begin{proof}
+Each bookkeeping-equivalent stage changes presentation only and adds no new operator power on the carrier it receives. Composing finitely many such stages still changes presentation only. Hence the composite is bookkeeping-equivalent.
+\end{proof}
+
+\subsection{Composition and alternation}
+
+\begin{theorem}[Composition and alternation closure]\label{thm:composition-closure}
+No finite composition, alternation, or pipeline assembled from \same{} operators creates a new admissible operator family. If a composite is not bookkeeping-equivalent, then some stage already instantiates an audited kernel, and the composite is therefore either a rebranded registry family or inadmissible.
+\end{theorem}
+
+\begin{proof}
+Let
+\[
+F = F_n\circ F_{n-1}\circ \cdots \circ F_1
+\]
+be a finite \same{} pipeline on admissible input \(x\). If every stage is bookkeeping-equivalent on the input it receives, then \(F\) is bookkeeping-equivalent by \Cref{lem:bookkeeping-composition}. Assume instead that \(F\) is not bookkeeping-equivalent. Choose the least index \(j\) such that the prefix
+\[
+F_j\circ \cdots \circ F_1
+\]
+is not bookkeeping-equivalent. Then the shorter prefix \(F_{j-1}\circ \cdots \circ F_1\) is bookkeeping-equivalent, so the first standing-relevant departure occurs at stage \(F_j\). By \Cref{lem:kernel-provenance}, stage \(F_j\) already depends on an audited kernel. Later stages can only propagate, rename, or mask that kernel; they cannot turn it into a genuinely new \same{} family. Hence the composite is either a rebranded registry family or inadmissible.
+\end{proof}
+
+\subsection{Iteration and staged procedures}
+
+\begin{definition}[Staged or iterative procedure]
+A \emph{staged or iterative procedure} is a \same{} construction obtained by repeated application of candidate stages, together with a claimed output produced either at some finite stage or by passage to an eventual limit, stabilization, or completion object.
+\end{definition}
+
+\begin{theorem}[Iteration and staging closure]\label{thm:iteration-closure}
+No staged or iterative \same{} procedure creates a new admissible operator family.
+\end{theorem}
+
+\begin{proof}
+There are two cases.
+
+\emph{Finite-stage novelty.} If the alleged new content appears at some finite stage, then a finite prefix of the procedure is already non-bookkeeping. By \Cref{thm:composition-closure}, the novelty reduces to an audited kernel already present at that stage.
+
+\emph{Limit-stage novelty.} Suppose every finite stage is bookkeeping-equivalent and novelty is claimed only in an eventual output. Then some extra datum is needed to turn the stagewise trace into a standing-bearing result. That datum can only be a completion or total evaluator, an infinitary or idealized passage, a forcing or genericity move, a weighting or stabilization criterion, or a repair of nonstanding intermediate stages. Those possibilities are already closed by \Cref{prop:completion-family,prop:infinity,prop:forcing,prop:typicality,prop:repair,thm:closure-totalization}. Therefore the iterative scheme either reduces to a finite audited kernel or else relies on an already closed family. No new family emerges.
+\end{proof}
+
+\subsection{Diagonalization, self-reference, and fixed-point detours}
+
+\begin{lemma}[Standing-trap lemma]\label{lem:standing-trap}
+Let \(R\) be a fixed admissible regime and let \(f:R\to R\) be a standing-preserving endomorphism. If \(f\) uses no audited kernel beyond lawful self-redescription, then after normalization \(f\) intersects identity on every standing-bearing witness. Equivalently, a self-map that avoids identity can be admissible only by importing an audited kernel.
+\end{lemma}
+
+\begin{proof}
+If \(f\) uses no audited kernel, then every datum needed by \(f\) is standing-fixed within the regime. By \Cref{lem:auxiliary-datum}, \(f\) is therefore bookkeeping-equivalent. For a self-map on a fixed regime, bookkeeping equivalence means that after normalization the output is the same standing-bearing witness as the input. That is exactly identity capture. Hence an admissible self-map can avoid identity only by importing an audited kernel.
+\end{proof}
+
+\begin{theorem}[Diagonalization, self-reference, and fixed-point closure]\label{thm:diagonal-closure}
+No \same{} diagonal, self-referential, or fixed-point-based construction yields an admissible emergent operator family.
+\end{theorem}
+
+\begin{proof}
+A nontrivial diagonal or self-referential maneuver must do at least one of the following.
+\begin{enumerate}[label=(\alph*)]
+    \item choose a privileged code, coordinate, representative, or refinement among admissibly indistinguishable alternatives;
+    \item evaluate a self-applied or anti-diagonal expression where the underlying evaluator is not already total;
+    \item certify the diagonal object by appeal to a witness structure or a meta-level authority;
+    \item pass from finite diagonal data to an infinite or completed anti-diagonal object not locally generated at the point of action.
+\end{enumerate}
+Case (a) is choice or canonicalization, already closed by \Cref{prop:choice-selection,prop:canonical}. Case (b) is totalization or completion, already closed by \Cref{thm:closure-totalization,prop:completion-family}. Case (c) is model-theoretic existence or meta-foundational re-anchoring, already closed by \Cref{prop:model-existence,prop:meta-reanchoring}. Case (d) is the infinity or completion obstruction, already closed by \Cref{prop:infinity,prop:completion-family}.
+
+If none of (a)--(d) occurs, then the construction is only an admissible self-map inside the fixed regime. By \Cref{lem:standing-trap}, such a self-map reduces after normalization to identity capture rather than a new generator. In no case does diagonalization create an admissible emergent family.
+\end{proof}
+
+\subsection{Representation change, foundation swap, absoluteness, and transfer}
+
+\begin{definition}[Foundation-swap attack]
+A \emph{foundation-swap attack} is a \same{} pipeline that attempts to gain standing by translating an admissible object from one representational regime to another, performing an operator there, and translating back.
+\end{definition}
+
+\begin{definition}[Normalization-fixed overlap]
+Let \(R_1\) and \(R_2\) be admissible representational regimes with shared domain \(D\). The overlap is \emph{normalization-fixed} when equivalent presentations inside each regime are already identified up to lawful redescription.
+\end{definition}
+
+\begin{lemma}[Uniqueness of admissible translation on overlap]\label{lem:translation-uniqueness}
+Let \(R_1\) and \(R_2\) be admissible representational regimes with normalization-fixed overlap \(D\). If \(T,T':R_1\to R_2\) are admissible translations preserving standing on \(D\), then \(T\) and \(T'\) agree on \(D\) up to the fixed normalization.
+\end{lemma}
+
+\begin{proof}
+Assume there exists \(x\in D\) such that \(T(x)\) and \(T'(x)\) disagree after normalization. Because both translations preserve standing, the two outputs still purport to represent the same standing-bearing object. Their disagreement can therefore be resolved only by an extra arbitration rule, privileged interpretation, or other deciding datum that is not fixed by the overlap itself. By \Cref{cor:no-internalized-import,prop:framework-firewall}, such extra deciding data would be imported and hence inadmissible. Therefore no admissible disagreement is possible, and the two translations agree up to normalization.
+\end{proof}
+
+\begin{theorem}[Foundation-swap, absoluteness, and transfer closure]\label{thm:foundation-closure}
+No \same{} operator gains admissible standing by representation change, foundation swap, absoluteness transfer, or interpretation-and-return.
+\end{theorem}
+
+\begin{proof}
+Let a proposed operator move from regime \(R_1\) to regime \(R_2\) and back again on shared domain \(D\). If the forward and return translations are admissible on a normalization-fixed overlap, then \Cref{lem:translation-uniqueness} implies that the round trip changes presentation only. So the maneuver is bookkeeping.
+
+Assume instead that the swap is claimed to produce genuinely different standing-bearing content. Then at least one translation is not admissible as stated, or a privileged interpretation, external witness, selector, or meta-criterion has been smuggled in to decide what the returned object is. Those possibilities are exactly the obstructions of \Cref{prop:model-existence,prop:meta-reanchoring,prop:choice-selection}. If the swap relies on a transform-then-select step, \Cref{lem:transform-then-select} reduces it to bookkeeping or inadmissibility. Hence representation change, absoluteness, and transfer never create a new \same{} admissible family.
+\end{proof}
+
+\subsection{No-emergence theorem}
+
+\begin{definition}[Emergent operator family]
+An \emph{emergent operator family} is a purported \same{} family not already named in \Cref{sec:family-registry} whose admissible force is claimed to arise only from hidden-kernel disguise, composition, alternation, iteration, diagonalization, fixed-point detours, representation change, foundation swap, absoluteness, or transfer among registered families.
+\end{definition}
+
+\begin{theorem}[No admissible emergent family]\label{thm:no-emergence}
+No emergent operator family is admissible.
+\end{theorem}
+
+\begin{proof}
+Let \(\mathcal{F}\) be a purported emergent operator family. If a genuinely non-bookkeeping member of \(\mathcal{F}\) exists, then by \Cref{lem:kernel-provenance} it exhibits an audited kernel. If that kernel is already one of the named registry families, then \(\mathcal{F}\) is merely that family in redescription. If novelty is claimed to arise from assembly rather than from a primitive kernel, then \Cref{thm:composition-closure,thm:iteration-closure,thm:diagonal-closure,thm:foundation-closure} show that the assembly is bookkeeping or inadmissible. Thus no \same{} admissible family remains outside the registry.
+\end{proof}
+
+\begin{remark}
+This section closes the last loophole available before the global theorem. Once the family layer and the interaction layer are both closed, the main theorem is immediate.
+\end{remark}

@@ -1,0 +1,105 @@
+\section{Reviewer-facing theorem dependency appendix}
+\label{sec:dependency-appendix}
+
+This appendix records the logical dependency structure of the hardened self-contained manuscript in a form intended for referees. The crucial point is simple: the main closure theorem is already proved before the downstream and boundary chapters begin, and the later material does not feed back into the proof spine.
+
+\subsection*{Section-level dependency spine}
+
+\[
+\begin{array}{c}
+\Cref{sec:framework} \\
+\downarrow \\
+\Cref{sec:partial-algebras} \longrightarrow \Cref{sec:totalization-exhaustion} \\
+\searrow \qquad \swarrow \\
+\Cref{sec:family-registry} \longleftarrow \Cref{sec:family-exhaustions} \\
+\downarrow \\
+\Cref{sec:interaction} \\
+\downarrow \\
+\Cref{sec:main-closure} \\
+\downarrow \\
+\Cref{sec:downstream} \\
+\downarrow \\
+\Cref{sec:boundary-sharpness}
+\end{array}
+\]
+
+The leftward arrow from \Cref{sec:family-exhaustions} records a proof dependency, not a narrative one. The appendix is placed later only for readability. No arrow points upward from \Cref{sec:downstream} or \Cref{sec:boundary-sharpness} back into \Cref{sec:main-closure}.
+
+\subsection*{Minimal load-bearing spine}
+
+\begin{enumerate}[label=\textbf{D\arabic*:}, leftmargin=2.8em]
+    \item \Cref{prop:framework-firewall,lem:auxiliary-datum} fix the admissibility policy and the standing-fixed versus imported-data reduction used throughout the manuscript.
+    \item \Cref{lem:old-graph-change,lem:domain-fixity,thm:no-totalization} show that admissible partiality cannot be totalized on the standing-bearing carrier.
+    \item \Cref{lem:finite-exhaustion-totalization,prop:five-class-disposition,thm:closure-totalization} prove that every \same{} totalization strategy is covered and blocked or vacuous.
+    \item The family-wise propositions in \Cref{sec:family-registry}, together with the detailed case analyses of \Cref{sec:family-exhaustions}, prove \Cref{thm:registry}.
+    \item \Cref{thm:no-emergence} closes the remaining loophole by showing that interaction among registered families does not create a new admissible family.
+    \item \Cref{thm:main-closure} is then immediate. Everything after that point is downstream classification, scope delimitation, or referee guidance.
+\end{enumerate}
+
+\subsection*{Proof-obligation checklist}
+
+{\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.27\textwidth} >{\raggedright\arraybackslash}p{0.47\textwidth} >{\raggedright\arraybackslash}p{0.16\textwidth}}
+\toprule
+Proof obligation & How the manuscript discharges it & Primary location \\
+\midrule
+\endfirsthead
+\toprule
+Proof obligation & How the manuscript discharges it & Primary location \\
+\midrule
+\endhead
+Show that no-totalization is derived rather than stipulated & Admissible extension does not assume old-domain equality; graph change on the old carrier is isolated first, and domain fixity is then deduced & \Cref{sec:partial-algebras}, \Cref{prop:no-definitional-loophole} \\
+Cover all \same{} totalization mechanisms & Five covered classes are listed, with explicit note that exhaustive coverage rather than disjoint partition is what is required & \Cref{sec:totalization-exhaustion} \\
+Provide a common reduction for family-wise claims & Auxiliary-datum dichotomy reduces each family to standing-fixed versus imported data & \Cref{lem:auxiliary-datum} \\
+Show family closure without external certificates & Each named family is proved in-body or by appendical case exhaustion inside the same manuscript & \Cref{sec:family-registry}, Appendix \Cref{sec:family-exhaustions} \\
+Close interaction loopholes & Composition, iteration, diagonalization, and foundation-swap schemes are normalized to already audited kernels & \Cref{sec:interaction} \\
+Show downstream chapters are non-load-bearing & Explicit dependency ledger and non-circularity proposition separate proof spine from consequences & \Cref{prop:no-circularity}, this appendix \\
+\bottomrule
+\end{longtable}
+}
+
+\subsection*{Theorem ledger}
+
+{\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.21\textwidth} >{\raggedright\arraybackslash}p{0.41\textwidth} >{\raggedright\arraybackslash}p{0.26\textwidth}}
+\toprule
+Result & Direct dependencies & Used later in \\
+\midrule
+\endfirsthead
+\toprule
+Result & Direct dependencies & Used later in \\
+\midrule
+\endhead
+\Cref{prop:framework-firewall} & Definitions of standing, lawful redescription, bookkeeping equivalence, and \same{} operators in \Cref{sec:framework} & All later sections \\
+\Cref{lem:auxiliary-datum} & Definitions of standing-fixed and imported data together with \Cref{prop:framework-firewall} & Family registry, interaction chapter, \Cref{thm:sharpness} \\
+\Cref{lem:old-graph-change} & Partial-algebra setup in \Cref{sec:partial-algebras} & \Cref{lem:domain-fixity,prop:no-definitional-loophole,thm:sharpness} \\
+\Cref{lem:domain-fixity} & \Cref{lem:old-graph-change,prop:framework-firewall} plus the \same{} carrier convention & \Cref{thm:no-totalization,thm:sharpness} \\
+\Cref{thm:no-totalization} & \Cref{lem:domain-fixity} & \Cref{prop:five-class-disposition,thm:closure-totalization,thm:main-closure,thm:sharpness} \\
+\Cref{lem:finite-exhaustion-totalization} & Distinction among graph change, carrier change, evaluative completion, pure notation, and non-conservative family change & \Cref{prop:five-class-disposition,thm:closure-totalization} \\
+\Cref{thm:choice-appendix} & \Cref{lem:choice-trichotomy,lem:transform-then-select,lem:multivalued-refine,lem:complexity-noncanonicity} & \Cref{prop:choice-selection,thm:foundation-closure} \\
+\Cref{thm:forcing-appendix} & \Cref{thm:choice-appendix,prop:completion-family,prop:model-existence,prop:infinity,prop:meta-reanchoring} & \Cref{prop:forcing} \\
+\Cref{thm:repair-exhaustion} & \Cref{cor:no-posthoc,cor:no-deferred,prop:typicality,prop:framework-firewall,prop:meta-reanchoring} & \Cref{prop:repair} \\
+\Cref{thm:closure-totalization} & \Cref{lem:finite-exhaustion-totalization,prop:five-class-disposition} & \Cref{thm:diagonal-closure,thm:main-closure} \\
+Family propositions in \Cref{sec:family-registry} & \Cref{lem:auxiliary-datum} together with the appendical exhaustions and family-specific in-body arguments & \Cref{thm:registry} and downstream applications \\
+\Cref{thm:registry} & All propositions in \Cref{sec:family-registry} & \Cref{thm:no-emergence,thm:main-closure,thm:model-collapse,thm:sharpness} \\
+\Cref{lem:kernel-provenance} & \Cref{lem:auxiliary-datum} plus the audited-kernel vocabulary abstracted from the registry & \Cref{thm:composition-closure,thm:no-emergence,thm:main-closure,lem:standing-trap} \\
+\Cref{thm:composition-closure} & \Cref{lem:bookkeeping-composition,lem:kernel-provenance} & \Cref{thm:iteration-closure,thm:no-emergence} \\
+\Cref{thm:iteration-closure} & \Cref{thm:composition-closure} together with closure of completion, forcing, infinity, typicality, and repair & \Cref{thm:no-emergence} \\
+\Cref{lem:standing-trap} & \Cref{lem:auxiliary-datum,lem:kernel-provenance} plus normalization of self-redescription & \Cref{thm:diagonal-closure,thm:fixedpoint-collapse} \\
+\Cref{lem:translation-uniqueness} & Normalization-fixed overlap, \Cref{cor:no-internalized-import}, and the framework firewall & \Cref{thm:foundation-closure,thm:closure-certificates} \\
+\Cref{thm:diagonal-closure} & Closure of choice, canonicalization, totalization, completion, model existence, infinity, and meta-reanchoring; \Cref{lem:standing-trap} & \Cref{thm:no-emergence,thm:fixedpoint-collapse} \\
+\Cref{thm:foundation-closure} & \Cref{lem:translation-uniqueness,prop:model-existence,prop:meta-reanchoring,prop:choice-selection,lem:transform-then-select} & \Cref{thm:no-emergence,cor:no-foundation-rescue,thm:sharpness,thm:closure-certificates} \\
+\Cref{thm:no-emergence} & \Cref{lem:kernel-provenance,thm:composition-closure,thm:iteration-closure,thm:diagonal-closure,thm:foundation-closure} & \Cref{thm:main-closure,cor:no-hidden-kernel,thm:downstream-normal-form} \\
+\Cref{thm:main-closure} & \Cref{lem:kernel-provenance,thm:registry,thm:no-emergence,thm:no-totalization,thm:closure-totalization,prop:repair} & All of \Cref{sec:downstream,sec:boundary-sharpness} \\
+\Cref{prop:no-definitional-loophole} & Direct inspection of the definitions together with \Cref{lem:domain-fixity} & reviewer-facing boundary guidance \\
+\Cref{thm:downstream-normal-form} & \Cref{thm:closure-certificates,thm:fixedpoint-collapse,thm:model-collapse,thm:universality-collapse,thm:main-closure} & terminal classification result in \Cref{sec:downstream} \\
+\Cref{prop:scope-boundary} & \Cref{thm:main-closure,prop:five-class-disposition,cor:residual-practice,thm:downstream-normal-form} & \Cref{cor:scope-change-only-exit,thm:sharpness} \\
+\Cref{thm:sharpness} & \Cref{lem:auxiliary-datum,cor:no-posthoc,cor:no-deferred,thm:no-totalization,prop:five-class-disposition,prop:completion-family,prop:infinity,prop:canonical,lem:translation-uniqueness,thm:closure-certificates,prop:compactness-family,prop:universality,prop:model-existence,prop:typicality,prop:meta-reanchoring} & terminal boundary result in \Cref{sec:boundary-sharpness} \\
+\Cref{prop:no-circularity} & Direct inspection of the proof of \Cref{thm:main-closure} together with the dependency spine summarized here & terminal reviewer aid \\
+\bottomrule
+\end{longtable}
+}
+
+\begin{remark}[How to referee the manuscript efficiently]
+A referee who wants the shortest route to the global claim can read \Cref{sec:framework,sec:partial-algebras,sec:totalization-exhaustion,sec:family-registry,sec:interaction,sec:main-closure} in order, consulting Appendix \Cref{sec:family-exhaustions} only when a detailed case exhaustion is desired. \Cref{sec:downstream} matters only for post-closure classification, while \Cref{sec:boundary-sharpness} matters only for scope delimitation, sharpness, and non-circularity. No hidden premise sits there.
+\end{remark}

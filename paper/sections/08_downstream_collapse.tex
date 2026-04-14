@@ -1,0 +1,100 @@
+\section{Downstream normal forms: closure certificates, standing traps, model-theoretic collapse, and universality as saturation}
+\label{sec:downstream}
+
+The main theorem is now proved. The present section therefore changes perspective. Instead of asking which operator families survive, it asks how several familiar theorem clusters should be read once closure is already in place. The answer is that they become downstream normal forms of the closure theorem rather than additional sources of standing-generation.
+
+\subsection{Closure certificates from forced coincidence}
+
+\begin{definition}[Closure certificate]
+A \emph{closure certificate} is an identity that records forced non-divergence between admissible presentations once normalization is fixed. It certifies coherence but contributes no independent standing-generative operator.
+\end{definition}
+
+\begin{theorem}[Forced-coincidence schema for interface identities]\label{thm:closure-certificates}
+Let \(R_1\) and \(R_2\) be overlapping admissible representational regimes with shared domain \(D\), and suppose an identity is obtained solely by admissible translation across that overlap after normalization is fixed. Then the identity is a closure certificate: it records forced coincidence on \(D\) and contributes no independent standing-generative operator.
+\end{theorem}
+
+\begin{proof}
+By \Cref{lem:translation-uniqueness}, admissible translations on the overlap are unique up to fixed normalization. Therefore an interface identity cannot owe its force to optional interpretation or extra structure. Any divergence would require an arbitration rule or privileged reading, both already excluded by \Cref{prop:meta-reanchoring,prop:framework-firewall}. What remains is exactly a certificate that no admissible divergence survives at the interface.
+\end{proof}
+
+\begin{corollary}[No surplus content at representational interfaces]\label{cor:no-surplus-interface}
+An identity that is a closure certificate carries no extra \same{} operator content beyond the non-divergence it certifies.
+\end{corollary}
+
+\begin{proof}
+If extra \same{} operator content were present, the interface identity would instantiate a new admissible family or a hidden kernel. That contradicts \Cref{thm:no-emergence,cor:no-hidden-kernel}. Hence closure certificates are terminal with respect to \same{} operator power.
+\end{proof}
+
+\subsection{Fixed points as standing traps}
+
+\begin{theorem}[Fixed-point theorems as standing traps]\label{thm:fixedpoint-collapse}
+Banach-, Brouwer-, and Tarski-style fixed-point theorems are downstream consequences of closure rather than independent \same{} operator principles. In a closed admissible regime, a standing-preserving endomorphism can only yield identity capture, not a new operator family.
+\end{theorem}
+
+\begin{proof}
+By \Cref{thm:diagonal-closure}, self-reference and fixed-point detours do not generate new admissible families. More locally, \Cref{lem:standing-trap} shows that a standing-preserving endomorphism which uses no audited kernel reduces after normalization to identity capture. Any attempt to recover a fixed point by extra selection, completion, infinitary passage, or semantic certification falls back into already closed families by \Cref{prop:choice-selection,prop:completion-family,prop:infinity,prop:model-existence}. Thus the fixed point is not a new generator. It is the residue left behind when admissible escape is blocked.
+\end{proof}
+
+\begin{corollary}[Identity capture is residual, not generative]\label{cor:identity-capture}
+In the fixed-point setting, admissible self-redescription leaves behind a standing residue but creates no new standing-bearing layer.
+\end{corollary}
+
+\begin{proof}
+This is the operator-level reading of \Cref{thm:fixedpoint-collapse}. The fixed point is what remains once admissible escape is blocked; it is not an additional construction principle.
+\end{proof}
+
+\subsection{Model-theoretic collapse as extension invariance}
+
+\begin{definition}[Satisfiability standing]
+In this section, \emph{satisfiability standing} means the standing-bearing status of a constraint package under admissible extension or lawful redescription.
+\end{definition}
+
+\begin{theorem}[Model-theoretic collapse]\label{thm:model-collapse}
+Within the standing-relative framework of this paper, Godel completeness, compactness, and Loewenheim--Skolem do not represent three independent standing-generative principles. They are three projections of a single invariant: satisfiability standing is preserved under admissible extension.
+\end{theorem}
+
+\begin{proof}
+For completeness, compare syntactic and semantic presentations of the same standing-bearing theory. By \Cref{thm:closure-certificates,thm:foundation-closure}, admissible translation across such an interface cannot diverge once normalization is fixed. The content is therefore interface coincidence, not a new generator.
+
+For compactness, the apparent passage from finitely satisfiable fragments to global satisfiability is not an additional operator family. Any non-bookkeeping force would have to come from a standing-external family of constraints or a completion move, both already blocked by \Cref{prop:compactness-family,prop:completion-family,thm:closure-totalization}. What remains is the preservation of satisfiability standing under admissible extension.
+
+For Loewenheim--Skolem, changing witness size or presentation cannot itself bear standing. Otherwise standing would depend on a representation parameter, contrary to \Cref{thm:foundation-closure,prop:model-existence}. The residual content is again that satisfiability standing survives lawful redescription of the witness environment.
+
+Thus the three results are surface projections of one extension-invariance principle rather than independent operator sources.
+\end{proof}
+
+\begin{corollary}[No independent model-theoretic generator]\label{cor:no-model-generator}
+Model-theoretic technique may remain as theorem schema or witness management, but it supplies no new \same{} admissible operator family.
+\end{corollary}
+
+\begin{proof}
+Any such family would contradict either \Cref{prop:model-existence,prop:compactness-family} directly or the global closure theorem \Cref{thm:main-closure}.
+\end{proof}
+
+\subsection{Universality as closure saturation}
+
+\begin{theorem}[Universality as closure saturation]\label{thm:universality-collapse}
+Initial objects, terminal objects, universal-property witnesses, and adjunction correspondences are downstream expressions of closure saturation. Their apparent uniqueness is the surface trace of forced non-divergence under lawful redescription, not an independent \same{} generator.
+\end{theorem}
+
+\begin{proof}
+Universal-property existence, taken as an operator, is already blocked by \Cref{prop:universality}; non-vacuous use requires a standing-external comparison totality. Likewise any claim that one mediator or representative is distinguished by more than bookkeeping runs into \Cref{prop:choice-selection,prop:canonical}. Once those operator-level obstructions are removed, what remains is only the closure fact that admissible mediations cannot diverge once the governing constraints are fixed. By \Cref{thm:closure-certificates}, that non-divergence is a closure certificate. Hence universality notions collapse to closure saturation, and their uniqueness clauses record saturation rather than introduce new structure.
+\end{proof}
+
+\begin{corollary}[Uniqueness is not primitive]\label{cor:uniqueness-not-primitive}
+In admissible universal constructions, uniqueness is a bookkeeping consequence of closure saturation.
+\end{corollary}
+
+\begin{proof}
+A primitive uniqueness source would add a new selector or privileged representative rule, contrary to \Cref{prop:choice-selection,prop:canonical}. Therefore uniqueness is the residue of non-divergent admissible mediation.
+\end{proof}
+
+\subsection{Architectural status of the downstream chapter}
+
+\begin{theorem}[Downstream normal-form theorem]\label{thm:downstream-normal-form}
+The classifications proved in this section are corollary-level normal forms of \Cref{thm:main-closure}. They do not enlarge the proof spine and they do not reopen any exhausted escape route.
+\end{theorem}
+
+\begin{proof}
+\Cref{thm:closure-certificates} depends on \Cref{lem:translation-uniqueness,thm:no-emergence}; \Cref{thm:fixedpoint-collapse} depends on \Cref{lem:standing-trap,thm:diagonal-closure}; \Cref{thm:model-collapse} depends on interface closure, compactness/completion classification, model existence, and foundation closure; \Cref{thm:universality-collapse} depends on universal-property inadmissibility, choice/canonical closure, and closure certificates. In each case the downstream result is obtained by reclassifying already closed mechanisms. No new admissible kernel appears. Thus the chapter is genuinely downstream.
+\end{proof}

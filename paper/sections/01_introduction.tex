@@ -1,0 +1,63 @@
+\section{Introduction}
+
+This paper studies the following question.
+
+\begin{quote}
+\emph{Once the standing-bearing carrier is fixed, can any \same{} operator generate new standing on that same carrier?}
+\end{quote}
+
+The theorem proved here answers no. Every \same{} operator is either bookkeeping-equivalent or inadmissible. The proof is not a one-line impossibility argument. It is a layered exhaustion: first graph rigidity on the standing-bearing carrier, then a finite audit of totalization moves, then family-wise reduction to standing-fixed versus imported data, and finally an interaction theorem showing that no hidden family emerges by assembly.
+
+\subsection*{Why a hardening pass is needed}
+
+A manuscript of this scope is vulnerable in two places. The first is circularity: a no-totalization theorem cannot be allowed to hide inside the definition of extension. The second is diffuseness: family-wise impossibility claims must be derived from a common load-bearing principle rather than from a collection of slogans. The present build addresses both points explicitly.
+
+\begin{enumerate}[label=\arabic*.]
+    \item In \Cref{sec:partial-algebras}, admissible extension is formulated without building in equality of old operator domains. Domain fixity is then derived from graph rigidity on the standing-bearing carrier.
+    \item In \Cref{sec:framework}, \Cref{lem:auxiliary-datum} isolates the common reduction used throughout the family layer: if the datum needed by a purported operator is already standing-fixed, the operator is bookkeeping; if not, the datum is imported and the operator is inadmissible.
+\end{enumerate}
+
+\subsection*{Target claim}
+
+The global theorem can therefore be stated soberly as follows.
+
+\begin{quote}
+\emph{For a nondegenerate standing-relative regime, every \same{} operator on the standing-bearing carrier is bookkeeping-equivalent or inadmissible.}
+\end{quote}
+
+The phrase \emph{closed by exhaustion} records the proof method. The theorem is obtained by exhausting the possible mechanisms by which new standing could be claimed and then showing that each mechanism either collapses to bookkeeping or exits the regime.
+
+\subsection*{Self-contained proof policy}
+
+Every load-bearing step is proved inside the manuscript. Appendices are used only to move long but straightforward case analyses out of the main narrative; they are part of the derivation, not repositories of external certificates. In particular, the proof spine does not rely on any uploaded notes as premises.
+
+Three editorial consequences are important.
+
+\begin{enumerate}[label=\arabic*.]
+    \item The family layer is written as a derivation layer rather than as a registry of prior closures.
+    \item The interaction layer proves its own translation-uniqueness and standing-trap lemmas before using them.
+    \item The downstream and boundary chapters are explicitly separated from the load-bearing proof spine, and the dependency appendix makes that separation auditable.
+\end{enumerate}
+
+\subsection*{Load-bearing steps of the proof}
+
+The proof spine has six steps.
+
+\begin{enumerate}[label=\textbf{T\arabic*:}, leftmargin=2.8em]
+    \item Graph rigidity on the standing-bearing carrier rules out \same{} totalization of a partial operator (\Cref{lem:domain-fixity,thm:no-totalization}).
+    \item Every totalization attempt falls under a finite non-disjoint list of five mechanisms, all blocked or vacuous (\Cref{lem:finite-exhaustion-totalization,thm:closure-totalization}).
+    \item The auxiliary-datum dichotomy reduces family-wise claims to one question: is the governing datum standing-fixed or imported? (\Cref{lem:auxiliary-datum}).
+    \item The named operator families collapse accordingly to bookkeeping or inadmissibility, with detailed exhaustions for selection, forcing, and repair placed in Appendix \Cref{sec:family-exhaustions} (\Cref{thm:registry}).
+    \item Composition, iteration, diagonalization, and representation change do not create a new admissible family from already closed ones (\Cref{thm:no-emergence}).
+    \item Hence every \same{} operator is bookkeeping-equivalent or inadmissible, yielding the global closure theorem (\Cref{thm:main-closure}).
+\end{enumerate}
+
+After these six steps, the remaining sections are downstream rather than load-bearing. \Cref{sec:downstream} reclassifies familiar theorem clusters as normal forms of the closure theorem. \Cref{sec:boundary-sharpness} then isolates scope, sharpness, and referee-facing non-circularity.
+
+\subsection*{What the paper does and does not claim}
+
+The claim is about operator-level admissibility on a fixed standing-bearing carrier. The paper does not deny the mathematical utility of forcing, compactness, model theory, universality, fixed-point theorems, or foundation changes when those are used as external methods or as openly new regimes. It denies only the stronger re-entry claim that such methods generate additional \same{} admissible operator power on the original carrier.
+
+\subsection*{Organization}
+
+\Cref{sec:framework} fixes the standing-relative vocabulary and proves the auxiliary-datum dichotomy. \Cref{sec:partial-algebras} proves graph rigidity and the impossibility of \same{} totalization on the standing-bearing carrier. \Cref{sec:totalization-exhaustion} proves that every totalization attempt falls under a finite covered list. \Cref{sec:family-registry} derives closure family by family. \Cref{sec:interaction} closes the interaction loophole. \Cref{sec:main-closure} states and proves the global theorem. \Cref{sec:downstream} records downstream normal forms, and \Cref{sec:boundary-sharpness} records scope, sharpness, and reviewer guidance. Appendix \Cref{sec:family-exhaustions} contains the detailed family exhaustions used in the proof spine, and Appendix \Cref{sec:dependency-appendix} records the dependency ledger.
