@@ -16,6 +16,7 @@ This standalone package contains:
 - `MathClosurePaperStatements.lean`
 - `SameScopeClosureExhaustionPaperStatements.lean`
 - `SameScopeClosureExhaustionAxiomCheck.lean`
+- `formalization_scope.md`
 
 ## Formalization status
 
